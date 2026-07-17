@@ -105,12 +105,3 @@ python3 ex2/oracle.py
 flake8 .
 mypy .
 ```
-
-## 🤖 AI Usage Notice
-
-In line with the project's AI Instructions chapter, any AI-assisted code in this
-repository was reviewed, tested, and fully understood before submission. AI was
-used to reduce repetitive tasks and support learning, not to replace
-understanding of the underlying concepts: virtual environment isolation,
-pip/Poetry dependency management, and secure configuration via environment
-variables.
